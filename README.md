@@ -1,11 +1,11 @@
 <!-- GitHub Profile README | GHOST DEV (B.A) -->
 <div align="center">
 
-# GHOST DEV👽🪐 (B.A)
+<h1>GHOST DEV👽🪐 (B.A)</h1>
 
-### Full-Stack Software & Blockchain Engineer
+<h3>Full-Stack Software &amp; Blockchain Engineer</h3>
 
-**Building reliable applications, scalable backends, secure Web3 systems, and thoughtful automation.**
+<p><strong>Building reliable applications, scalable backends, secure Web3 systems, and thoughtful automation.</strong></p>
 
 <img src="https://img.shields.io/badge/Full--Stack_Engineering-111827?style=for-the-badge&logo=codefactor&logoColor=white" alt="Full-Stack Engineering" />
 <img src="https://img.shields.io/badge/Blockchain_Development-4F46E5?style=for-the-badge&logo=ethereum&logoColor=white" alt="Blockchain Development" />
@@ -38,7 +38,7 @@ I care about **clean architecture, performance, security, reliability, and maint
 
 <div align="center">
 
-### Languages & Web
+<h3>Languages &amp; Web</h3>
 
 <img title="JavaScript" alt="JavaScript" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
 <img title="TypeScript" alt="TypeScript" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />&nbsp;&nbsp;
@@ -46,7 +46,7 @@ I care about **clean architecture, performance, security, reliability, and maint
 <img title="HTML5" alt="HTML5" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;&nbsp;
 <img title="CSS3" alt="CSS3" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
 
-### Backend, Databases & Caching
+<h3>Backend, Databases &amp; Caching</h3>
 
 <img title="Node.js" alt="Node.js" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />&nbsp;&nbsp;
 <img title="Express.js" alt="Express.js" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />&nbsp;&nbsp;
@@ -62,7 +62,7 @@ I care about **clean architecture, performance, security, reliability, and maint
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-### Infrastructure & Developer Tools
+<h3>Infrastructure &amp; Developer Tools</h3>
 
 <img title="Docker" alt="Docker" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />&nbsp;&nbsp;
 <img title="Git" alt="Git" height="43" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;&nbsp;
@@ -77,7 +77,7 @@ I care about **clean architecture, performance, security, reliability, and maint
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-### Blockchain, APIs & Bot Frameworks
+<h3>Blockchain, APIs &amp; Bot Frameworks</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Solana-151515?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" />
@@ -109,11 +109,11 @@ I care about **clean architecture, performance, security, reliability, and maint
 
 <div align="center">
 
-### 🤝 Let's Connect
+<h3>🤝 Let's Connect</h3>
 
-**Interested in software engineering, blockchain infrastructure, backend systems, or automation?**
+<p><strong>Interested in software engineering, blockchain infrastructure, backend systems, or automation?</strong></p>
 
-📧 **support@saturnbots.org**
+<p>📧 <strong>support@saturnbots.org</strong></p>
 
 <sub>Build thoughtfully. Secure by default. Improve continuously.</sub>
 
