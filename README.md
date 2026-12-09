@@ -97,7 +97,7 @@ My focus is on **security, maintainability, responsiveness, reliability, and tho
 
 <p>Open to meaningful conversations about engineering, blockchain infrastructure, backend development, and automation.</p>
 
-<p>📧 <strong>support@saturnbots.org</strong></p>
+<p>📧 <strong>x.com/saturnecosystem</strong></p>
 
 <sub>Engineer thoughtfully. Build securely. Improve continuously.</sub>
 
